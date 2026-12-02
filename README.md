@@ -11,8 +11,8 @@ computer: no account, no cloud.
 
 | Your computer | The file to download |
 | --- | --- |
-| Mac (Apple silicon or Intel) | `VTX-Silva_<version>_free_macos-universal_portable.zip` — unzip it and move VTX Silva to Applications |
-| Windows 10 / 11 (x64) | `VTX-Silva_<version>_free_windows-x64_portable.zip` — unzip and run `VTX Silva.exe`, nothing to install |
+| Mac (Apple silicon or Intel) | `VTX-Silva_<version>_macos-universal_portable.zip` — unzip it and move VTX Silva to Applications |
+| Windows 10 / 11 (x64) | `VTX-Silva_<version>_windows-x64_portable.zip` — unzip and run `VTX Silva.exe`, nothing to install |
 
 `SHA256SUMS.txt` beside them lists each file's checksum.
 
